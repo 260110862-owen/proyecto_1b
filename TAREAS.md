@@ -17,9 +17,9 @@
 | T06 | java/problema-1 | Solución Java del problema 1 (Problema1.java) | T02 | Gálvez Ortiz Leonardo | leo-hiumbe-1017 | 260110862-owen | Pendiente | — |
 | T07 | docs/problema-1 | README del problema 1 con ejemplo e instrucciones | T06 | Gálvez Ortiz Leonardo | leo-hiumbe-1017 | 260110862-owen | Pendiente | — |
 | T08 | pruebas/problema-1 | Diez casos manuales del problema 1 | T06 | Gálvez Ortiz Leonardo | leo-hiumbe-1017 | 260110862-owen | Pendiente | — |
-| T09 | java/problema-2 | Solución Java del problema 2 (Problema2.java) | T02 | Cornejo Porras Uzziel Martín | uzzielmartin | USUARIO_SAUL | Pendiente | — |
+| T09 | java/problema-2 | Solución Java del problema 2 (Problema2.java) | T02 | Cornejo Porras Uzziel Martín | uzzielmartin | 260110862-owen | Pendiente | — |
 | T10 | docs/problema-2 | README del problema 2 con ejemplo e instrucciones | T09 | López Hernández Saúl | USUARIO_SAUL | uzzielmartin | Pendiente | — |
-| T11 | pruebas/problema-2 | Diez casos manuales del problema 2 | T09 | Cornejo Porras Uzziel Martín | uzzielmartin | 260110042-hani | Pendiente | — |
+| T11 | pruebas/problema-2 | Diez casos manuales del problema 2 | T09 | Cornejo Porras Uzziel Martín | uzzielmartin | 260110862-owen | Pendiente | — |
 | T12 | web/resultados | Análisis de resultados y conclusión en index.html | T05, T07, T08, T10, T11 | Cornejo Porras Uzziel Martín | uzzielmartin | 260110862-owen | Pendiente | — |
 | T13 | web/estilos | Completar css/estilos.css y revisar enlaces e imágenes | T12 | Gutiérrez Hernández Hendrick Owen | 260110862-owen | 260110042-hani | Pendiente | — |
 | T14 | docs/presentacion | Subir presentación final de 12 minutos en presentacion/ | T12 | López Hernández Saúl | USUARIO_SAUL | uzzielmartin | Pendiente | — |
