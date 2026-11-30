@@ -12,7 +12,7 @@ condiciones de subsidio educativo.
 - Gálvez Ortiz Leonardo (`260110349`) — `leo-hiumbe-1017`
 - López Hernández Saúl (`260110810`) — `saullh66`
 ## Enlaces del proyecto
-- **Página web publicada (GitHub Pages):** https://260110862-owen.github.io/proyecto-1b/
+- **Página web publicada (GitHub Pages):** https://260110862-owen.github.io/proyecto_1b/
 - **Registro de tareas y Pull Requests:** [TAREAS.md](TAREAS.md)
 - **Problema 1 (Geométrico-Vectorial):** [Documentación](problemas/problema-1/README.md) | [Código
 Java](problemas/problema-1/src/Problema1.java) | [10 Casos de prueba](problemas/problema-1/pruebas/casos-prueba.md)
