@@ -22,7 +22,7 @@
 | T11 | pruebas/problema-2 | Diez casos manuales del problema 2 | T09 | Cornejo Porras Uzziel Martín | uzzielmartin | 260110862-owen | Integrada | https://github.com/260110862-owen/proyecto_1b/pull/9/commits |
 | T12 | web/resultados | Análisis de resultados y conclusión en index.html | T05, T07, T08, T10, T11 | Cornejo Porras Uzziel Martín | uzzielmartin | 260110862-owen | Integrada | https://github.com/260110862-owen/proyecto_1b/pull/12/commits |
 | T13 | web/estilos | Completar css/estilos.css y revisar enlaces e imágenes | T12 | Gutiérrez Hernández Hendrick Owen | 260110862-owen | leo-hiumbe-1017 | Integrada | https://github.com/260110862-owen/proyecto_1b/pull/7/commits |
-| T14 | docs/presentacion | Subir presentación final de 12 minutos en presentacion/ | T12 | Gutiérrez Hernández Hendrick Owen | leo-hiumbe-1017 | 260110862-owen| Integrada | https://github.com/260110862-owen/proyecto_1b/pull/19/commits |
+| T14 | docs/presentacion | Subir presentación final de 12 minutos en presentacion/ | T12 | Gálvez Ortiz Leonardo | leo-hiumbe-1017 | 260110862-owen| Integrada | https://github.com/260110862-owen/proyecto_1b/pull/19/commits |
 | T15 | docs/portada-repo | Completar README.md raíz con resumen y enlaces | T13, T14 | López Hernández Saúl |  saullh66 | leo-hiumbe-1017 | Integrada | https://github.com/260110862-owen/proyecto_1b/pull/18/commits |
 | T16 | revision/final | Revisión final completa y registro en docs/revision-final.md | T15 | Gutiérrez Hernández Hendrick Owen | 260110862-owen | uzzielmartin | Integrada | https://github.com/260110862-owen/proyecto_1b/pull/21/commits |
 
