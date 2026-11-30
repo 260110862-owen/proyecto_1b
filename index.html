@@ -19,21 +19,50 @@
  </div>
  </nav>
  <header class="hero">
- <!-- SECCION T03: TITULO -->
+ <div class="hero-content">
+ <span class="badge">Proyecto Integrador &bull; Primer Semestre &bull; Java</span>
+ <h1>Programa de C&aacute;lculo Geom&eacute;trico-Vectorial y Evaluador de Impuestos</h1>
+ <p class="hero-subtitle">Automatizaci&oacute;n de c&aacute;lculos vectoriales en el plano cartesiano y determinaci&oacute;n l&oacute;gica de tasas impositivas educativas bajo la Metodolog&iacute;a de las 6 D's.</p>
+ </div>
  </header>
  <main>
  <section id="planteamiento" class="card">
- <!-- SECCION T03: OBJETIVO Y PROBLEMATICA -->
+ <div class="section-header">
+ <span class="section-tag">01 / Planteamiento</span>
+ <h2>Objetivo y Problem&aacute;tica</h2>
+ </div>
+ <div class="grid-2">
+ <article class="subcard">
+ <h3>Objetivo general</h3>
+ <p>Automatizar mediante dos programas en lenguaje Java el c&aacute;lculo de incrementos y magnitud de vectores entre dos puntos en el plano cartesiano, as&iacute; como la evaluaci&oacute;n de tasas impositivas por subsidio educativo mediante l&oacute;gica proposicional, reduciendo errores humanos y tiempos de respuesta.</p>
+ </article>
+ <article class="subcard">
+ <h3>Problem&aacute;tica</h3>
+ <p>Realizar de forma manual y repetitiva c&aacute;lculos de geometr&iacute;a vectorial con n&uacute;meros negativos o decimales extensos, y asignar tasas de impuestos (0%, 8% o 16%) combinando condiciones de acreditaci&oacute;n estudiantil y cat&aacute;logo educativo, ocasiona errores frecuentes y retrasa la atenci&oacute;n en entornos escolares y comerciales.</p>
+ </article>
+ </div>
  </section>
  <section id="metodologia" class="card">
- <!-- SECCION T04: METODOLOGIA -->
+ <div class="section-header">
+ <span class="section-tag">02 / Proceso</span>
+ <h2>Metodolog&iacute;a de las 6 D's y Flujo Colaborativo</h2>
+ </div>
+ <p class="lead">El desarrollo integr&oacute; conocimientos de C&aacute;lculo Diferencial, Matem&aacute;ticas Discretas, Fundamentos de Programaci&oacute;n, Taller de &Eacute;tica y Fundamentos de Investigaci&oacute;n, gestionado en GitHub mediante ramas independientes y revisi&oacute;n de Pull Requests:</p>
+ <ol class="pasos-6d">
+ <li><strong>Descripci&oacute;n del Problema</strong><span>Identificaci&oacute;n de la necesidad de automatizar c&aacute;lculos geom&eacute;trico-vectoriales y la evaluaci&oacute;n l&oacute;gica de impuestos.</span></li>
+ <li><strong>Definici&oacute;n de la Soluci&oacute;n</strong><span>Divisi&oacute;n en dos programas Java independientes (<code>Problema1.java</code> y <code>Problema2.java</code>) con entradas, procesos y salidas definidas.</span></li>
+ <li><strong>Dise&ntilde;o de la Soluci&oacute;n</strong><span>Diagramas de flujo bajo la norma ISO 5807:1985 con validaci&oacute;n de divisi&oacute;n entre cero y entradas binarias (0 o 1).</span></li>
+ <li><strong>Desarrollo de la Soluci&oacute;n</strong><span>Codificaci&oacute;n en Java aplicando distancia euclidiana y tablas de verdad proposicionales.</span></li>
+ <li><strong>Depuraci&oacute;n y Pruebas</strong><span>Ejecuci&oacute;n de 20 casos manuales (10 por problema) comparando c&aacute;lculo previo y verificaci&oacute;n en Desmos contra consola.</span></li>
+ <li><strong>Documentaci&oacute;n y Colaboraci&oacute;n</strong><span>Control de versiones por tareas (<code>T01</code> a <code>T16</code>), revisi&oacute;n cruzada entre pares y publicaci&oacute;n en GitHub Pages.</span></li>
+ </ol>
  </section>
  <section id="integrantes" class="card">
  <!-- SECCION T05: TABLA DE INTEGRANTES -->
  </section>
  <section id="resultados" class="card">
  <!-- SECCION T12: ANALISIS DE RESULTADOS Y CONCLUSION -->
-  div class="section-header">
+ <div class="section-header">
  <span class="section-tag">04 / Validaci&oacute;n y Cierre</span>
  <h2>An&aacute;lisis de Resultados y Conclusi&oacute;n</h2>
  </div>
@@ -46,37 +75,27 @@
  <div class="grid-2">
  <article class="subcard">
  <h3>Hallazgos comprobados</h3>
- <p>Los 10 casos del M&oacute;dulo Geom&eacute;trico-Vectorial (validados tambi&eacute;n en Desmos) y los
-10 casos del M&oacute;dulo L&oacute;gico-Financiero coincidieron exactamente a 2 decimales con el c&aacute;lculo
-manual. La automatizaci&oacute;n elimin&oacute; errores con negativos, decimales extensos y cifras grandes,
-validando entradas binarias (<code>0</code> o <code>1</code>) en tiempo real.</p>
+ <p>Los 10 casos del M&oacute;dulo Geom&eacute;trico-Vectorial (validados tambi&eacute;n en Desmos) y los 10 casos del M&oacute;dulo L&oacute;gico-Financiero coincidieron exactamente a 2 decimales con el c&aacute;lculo manual. La automatizaci&oacute;n elimin&oacute; errores con negativos, decimales extensos y cifras grandes, validando entradas binarias (<code>0</code> o <code>1</code>) en tiempo real.</p>
  </article>
  <article class="subcard">
  <h3>Dificultades y limitaciones</h3>
- <p>El m&oacute;dulo geom&eacute;trico opera &uacute;nicamente en 2D y requiere formato num&eacute;rico
-<code>x,y</code> (ingresar letras genera excepci&oacute;n). El m&oacute;dulo financiero contempla solo las tres
-tasas definidas (0%, 8% y 16%). Como mejora futura se propone a&ntilde;adir bloques <code>try-catch</code>,
-vectores 3D e interfaz gr&aacute;fica.</p>
+ <p>El m&oacute;dulo geom&eacute;trico opera &uacute;nicamente en 2D y requiere formato num&eacute;rico <code>x,y</code> (ingresar letras genera excepci&oacute;n). El m&oacute;dulo financiero contempla solo las tres tasas definidas (0%, 8% y 16%). Como mejora futura se propone a&ntilde;adir bloques <code>try-catch</code>, vectores 3D e interfaz gr&aacute;fica.</p>
  </article>
  </div>
  <div class="conclusion-box">
  <h3>Conclusi&oacute;n</h3>
- <p>Se cumpli&oacute; el objetivo de automatizar ambos procesos integrando las materias del primer semestre
-bajo la Metodolog&iacute;a de las 6 D's y pr&aacute;cticas reales de control de versiones con Git y GitHub,
-demostrando que las TIC transforman tareas manuales repetitivas en procesos r&aacute;pidos y confiables.</p>
+ <p>Se cumpli&oacute; el objetivo de automatizar ambos procesos integrando las materias del primer semestre bajo la Metodolog&iacute;a de las 6 D's y pr&aacute;cticas reales de control de versiones con Git y GitHub, demostrando que las TIC transforman tareas manuales repetitivas en procesos r&aacute;pidos y confiables.</p>
  </div>
  <div class="actions-bar">
  <a class="btn-primary" href="https://github.com/260110862-owen/proyecto_1b/blob/main/problemas/problema1/pruebas/casos-prueba.md" target="_blank">Ver 10 Pruebas &mdash; Problema 1</a>
  <a class="btn-secondary" href="https://github.com/260110862-owen/proyecto_1b/blob/main/problemas/problema2/pruebas/casos-prueba.md" target="_blank">Ver 10 Pruebas &mdash; Problema 2</a>
- <a class="btn-secondary" href="https://github.com/260110862-owen/proyecto_1b" target="_blank">Ir al
-Repositorio en GitHub</a>
+ <a class="btn-secondary" href="https://github.com/260110862-owen/proyecto_1b" target="_blank">Ir al Repositorio en GitHub</a>
  </div>
  </section>
  </main>
  <footer>
  <p><strong>Instituto Tecnol&oacute;gico Superior del Occidente del Estado de Hidalgo (ITSOEH)</strong></p>
- <p>Ingenier&iacute;a en Tecnolog&iacute;as de la Informaci&oacute;n y Comunicaciones &mdash; Grupo 1 "B"
-&mdash; Periodo Agosto&ndash;Diciembre 2026</p>
+ <p>Ingenier&iacute;a en Tecnolog&iacute;as de la Informaci&oacute;n y Comunicaciones &mdash; Grupo 1 "B" &mdash; Periodo Agosto&ndash;Diciembre 2026</p>
  </footer>
 </body>
 </html>
